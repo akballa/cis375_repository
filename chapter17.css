@@ -1,6 +1,6 @@
-/* CHAPTER 17 - WEBSITE DEPLOYMENT */
 
-/* Universal selector */
+/* CHAPTER 17 - AUTOMOTIVE WEBSITE */
+
 * {
     box-sizing: border-box;
 }
@@ -9,29 +9,29 @@
 body {
     margin: 0;
     font: 1rem/1.6 Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #333;
+    background-color: #e5e5e5;
+    color: #222;
 }
 
 /* Header */
 header {
-    background-color: #242424;
+    background-color: #151515;
     color: white;
     text-align: center;
-    padding: 2rem;
+    padding: 3rem;
 }
 
 header h1 {
     margin: 0;
 }
 
-/* Flexbox navigation */
+/* Navigation */
 nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 2rem;
-    background-color: #b84008;
+    background-color: #b30000;
     padding: 1rem;
 }
 
@@ -57,27 +57,33 @@ section {
 }
 
 h2, h3 {
-    color: #b84008;
+    color: #b30000;
 }
 
 /* Hero section */
 .hero {
+    background-color: #333;
+    color: white;
     text-align: center;
-    padding: 1rem;
+    padding: 2rem;
+    border-radius: 10px;
 }
 
-/* CSS Grid */
+.hero h2 {
+    color: white;
+}
+
+/* Car cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
 }
 
-/* Technology cards */
 .card {
     background-color: white;
     padding: 1.5rem;
-    border: 1px solid #ccc;
+    border-top: 5px solid #b30000;
     border-radius: 10px;
     box-shadow: 0 3px 6px #0002;
     transition: transform 0.3s;
@@ -87,18 +93,29 @@ h2, h3 {
     transform: translateY(-5px);
 }
 
+/* Favorite car features */
+#careers {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
 /* Resources section */
 .resources {
-    background-color: #ffe8d5;
+    background-color: #d5d5d5;
     padding: 2rem;
     text-align: center;
     border-radius: 10px;
 }
 
-/* Button styling */
+/* Button */
 .button {
     display: inline-block;
-    background-color: #b84008;
+    background-color: #b30000;
     color: white;
     padding: 12px 20px;
     border-radius: 5px;
@@ -107,7 +124,7 @@ h2, h3 {
 }
 
 .button:hover {
-    background-color: #242424;
+    background-color: #151515;
 }
 
 /* Accessibility */
@@ -132,10 +149,10 @@ a:focus-visible {
 
 /* Footer */
 footer {
-    background-color: #242424;
+    background-color: #151515;
     color: white;
     text-align: center;
-    padding: 1rem;
+    padding: 1.5rem;
 }
 
 footer a {
